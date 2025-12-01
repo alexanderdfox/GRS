@@ -1,0 +1,2 @@
+# GRS
+Global Resource Synchronizer
